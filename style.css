@@ -1,0 +1,81 @@
+
+
+header {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px 0;
+    text-align: center;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.container {
+    width: 90%;
+    max-width: 450px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    margin: 50px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    margin: 10px 0;
+    font-size: 1em;
+}
+
+button {
+    background-color: #fff;
+    color: #5563DE;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #5563DE;
+    color: #fff;
+}
+
+a {
+    color: #fff;
+    text-decoration: underline;
+}
+body {
+  background: linear-gradient(135deg, #eee9e9, #4a47a3);
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.btn-custom {
+  background-color: #fff;
+  color: #4a47a3;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background-color: #4a47a3;
+  color: #fff;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}

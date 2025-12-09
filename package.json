@@ -1,0 +1,17 @@
+{
+  "name": "vaccine-management",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": ["vaccine", "management", "booking", "healthcare", "appointment", "express", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "description": "A comprehensive web-based vaccination management system for booking vaccination slots and managing vaccination drives",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}
